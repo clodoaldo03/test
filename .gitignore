@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output (será gerado pelo GitHub Actions)
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*.local
